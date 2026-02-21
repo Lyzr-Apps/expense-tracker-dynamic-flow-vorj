@@ -1,0 +1,37 @@
+{
+  "agent_name": "Bill Extraction Agent",
+  "agent_id": "69995928cfb4f05aa49ea8c8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "vendor_name": {
+      "type": "string",
+      "description": "The business/vendor name from the bill"
+    },
+    "amount": {
+      "type": "number",
+      "description": "The total amount as a number"
+    },
+    "currency": {
+      "type": "string",
+      "description": "The currency code (e.g., USD)"
+    },
+    "date": {
+      "type": "string",
+      "description": "The date on the bill in YYYY-MM-DD format"
+    },
+    "category": {
+      "type": "string",
+      "description": "Expense category: Food & Dining, Transportation, or Shopping"
+    },
+    "description": {
+      "type": "string",
+      "description": "A brief one-line description of what was purchased"
+    },
+    "confidence": {
+      "type": "string",
+      "description": "Confidence level in the extraction: high, medium, or low"
+    }
+  }
+}

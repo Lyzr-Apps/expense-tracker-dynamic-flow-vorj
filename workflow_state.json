@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "bill_extraction_agent": {
+      "agent_id": "69995928cfb4f05aa49ea8c8",
+      "name": "Bill Extraction Agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro"
+    },
+    "budget_analyzer_agent": {
+      "agent_id": "69995928cfb4f05aa49ea8ca",
+      "name": "Budget Analyzer Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

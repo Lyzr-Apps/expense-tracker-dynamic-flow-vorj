@@ -1,0 +1,26 @@
+{
+  "agent_name": "Bill Extraction Agent",
+  "agent_id": "69995928cfb4f05aa49ea8c8",
+  "description": "Processes uploaded bill images/PDFs to extract vendor name, amount, date, and expense category (Food & Dining, Transportation, Shopping). Structures and stores extracted data date-wise.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "vendor_name": "string",
+    "amount": "number",
+    "currency": "string",
+    "date": "string",
+    "category": "string",
+    "description": "string",
+    "confidence": "string"
+  },
+  "example_response": {
+    "vendor_name": "sample string",
+    "amount": 0,
+    "currency": "sample string",
+    "date": "sample string",
+    "category": "sample string",
+    "description": "sample string",
+    "confidence": "sample string"
+  }
+}

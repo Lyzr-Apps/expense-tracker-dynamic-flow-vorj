@@ -1,0 +1,127 @@
+{
+  "agent_name": "Budget Analyzer Agent",
+  "agent_id": "69995928cfb4f05aa49ea8ca",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "daily_summaries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "description": "Date in YYYY-MM-DD format"
+          },
+          "total_spent": {
+            "type": "number",
+            "description": "Total amount spent on this day"
+          },
+          "daily_budget": {
+            "type": "number",
+            "description": "The configured daily budget amount"
+          },
+          "utilization_percentage": {
+            "type": "number",
+            "description": "Percentage of daily budget used"
+          },
+          "budget_status": {
+            "type": "string",
+            "description": "Budget status: under, warning, or over"
+          },
+          "category_breakdown": {
+            "type": "object",
+            "properties": {
+              "food_and_dining": {
+                "type": "number",
+                "description": "Amount spent on Food & Dining"
+              },
+              "transportation": {
+                "type": "number",
+                "description": "Amount spent on Transportation"
+              },
+              "shopping": {
+                "type": "number",
+                "description": "Amount spent on Shopping"
+              }
+            }
+          },
+          "expenses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "vendor_name": {
+                  "type": "string"
+                },
+                "amount": {
+                  "type": "number"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "description": "Date of the alert"
+          },
+          "type": {
+            "type": "string",
+            "description": "Alert type: warning or over_budget"
+          },
+          "message": {
+            "type": "string",
+            "description": "Alert message describing the budget situation"
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_spent": {
+          "type": "number",
+          "description": "Total amount spent across all days"
+        },
+        "total_days": {
+          "type": "number",
+          "description": "Number of days with expenses"
+        },
+        "average_daily_spend": {
+          "type": "number",
+          "description": "Average spending per day"
+        },
+        "days_over_budget": {
+          "type": "number",
+          "description": "Number of days where spending exceeded the budget"
+        },
+        "days_under_budget": {
+          "type": "number",
+          "description": "Number of days where spending was within budget"
+        },
+        "highest_category": {
+          "type": "string",
+          "description": "The expense category with the highest total spending"
+        },
+        "highest_category_amount": {
+          "type": "number",
+          "description": "Total amount spent in the highest category"
+        }
+      }
+    }
+  }
+}

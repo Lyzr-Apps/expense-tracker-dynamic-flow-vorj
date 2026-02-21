@@ -1,0 +1,88 @@
+{
+  "agent_name": "Budget Analyzer Agent",
+  "agent_id": "69995928cfb4f05aa49ea8ca",
+  "description": "Analyzes all stored expense records against the user's configured daily budget. Generates date-wise spending summaries, category breakdowns, budget utilization percentages, and alerts when daily spending approaches or exceeds the set budget.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "daily_summaries": [
+      {
+        "date": "string",
+        "total_spent": "number",
+        "daily_budget": "number",
+        "utilization_percentage": "number",
+        "budget_status": "string",
+        "category_breakdown": {
+          "food_and_dining": "number",
+          "transportation": "number",
+          "shopping": "number"
+        },
+        "expenses": [
+          {
+            "vendor_name": "string",
+            "amount": "number",
+            "category": "string",
+            "description": "string"
+          }
+        ]
+      }
+    ],
+    "alerts": [
+      {
+        "date": "string",
+        "type": "string",
+        "message": "string"
+      }
+    ],
+    "summary": {
+      "total_spent": "number",
+      "total_days": "number",
+      "average_daily_spend": "number",
+      "days_over_budget": "number",
+      "days_under_budget": "number",
+      "highest_category": "string",
+      "highest_category_amount": "number"
+    }
+  },
+  "example_response": {
+    "daily_summaries": [
+      {
+        "date": "sample string",
+        "total_spent": 0,
+        "daily_budget": 0,
+        "utilization_percentage": 0,
+        "budget_status": "sample string",
+        "category_breakdown": {
+          "food_and_dining": 0,
+          "transportation": 0,
+          "shopping": 0
+        },
+        "expenses": [
+          {
+            "vendor_name": "sample string",
+            "amount": 0,
+            "category": "sample string",
+            "description": "sample string"
+          }
+        ]
+      }
+    ],
+    "alerts": [
+      {
+        "date": "sample string",
+        "type": "sample string",
+        "message": "sample string"
+      }
+    ],
+    "summary": {
+      "total_spent": 0,
+      "total_days": 0,
+      "average_daily_spend": 0,
+      "days_over_budget": 0,
+      "days_under_budget": 0,
+      "highest_category": "sample string",
+      "highest_category_amount": 0
+    }
+  }
+}

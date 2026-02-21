@@ -1,0 +1,9 @@
+ExpenseBot - Smart Expense Filing Agent
+Build completed successfully.
+
+Agents:
+- Bill Extraction Agent: 69995928cfb4f05aa49ea8c8 (Google Gemini 2.5 Pro)
+- Budget Analyzer Agent: 69995928cfb4f05aa49ea8ca (OpenAI GPT-4.1)
+
+UI: app/page.tsx with 4 screens (Dashboard, Upload, Expenses, Settings)
+Theme: Dark Emerald

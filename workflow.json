@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "bill_extraction_agent",
+      "type": "Agent",
+      "label": "Bill Extraction Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995928cfb4f05aa49ea8c8"
+    },
+    {
+      "id": "budget_analyzer_agent",
+      "type": "Agent",
+      "label": "Budget Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995928cfb4f05aa49ea8ca"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "bill_extraction_agent"
+    },
+    {
+      "source": "bill_extraction_agent",
+      "target": "budget_analyzer_agent"
+    },
+    {
+      "source": "budget_analyzer_agent",
+      "target": "output_node"
+    }
+  ]
+}
